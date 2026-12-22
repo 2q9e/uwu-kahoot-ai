@@ -7,7 +7,7 @@
 ![Chrome extension](https://img.shields.io/badge/Chrome-Manifest%20V3-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Google%20AI%20Studio-Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-Multi--model-7c3aed?style=for-the-badge)
-![MIT](https://img.shields.io/badge/License-MIT-14b8a6?style=for-the-badge)
+![RAUL-1.0](https://img.shields.io/badge/License-RAUL--1.0-14b8a6?style=for-the-badge)
 
 **Bring your own API keys · Multiple provider keys · Local AI-answer history · No hosted AI backend**
 
@@ -23,7 +23,7 @@ UwU Kahoot AI sends question data from the selected Kahoot or Blooket player tab
 
 UwU Kahoot AI is a substantially modified derivative of [kAIhoot](https://github.com/Gavri-dev/kAIhoot), developed by [@Gavri-dev](https://github.com/Gavri-dev). The kAIhoot project credits [QuizGPT](https://github.com/im23b-busere/QuizGPT), by [Erik Buser (@im23b-busere)](https://github.com/im23b-busere), as its original base.
 
-Both upstream projects use MIT. Their copyright and license notices are retained in this repository's [LICENSE](LICENSE). UwU Kahoot AI adds broader provider support, multi-key management, model selection, fallback routing, and changes to question handling, diagnostics, and the user interface.
+Both upstream projects use MIT. Their copyright and license notices are retained in [LICENSES/MIT-PRIOR.txt](LICENSES/MIT-PRIOR.txt) and continue to govern upstream material. UwU Kahoot AI adds broader provider support, multi-key management, model selection, fallback routing, and changes to question handling, diagnostics, and the user interface.
 
 For Kahoot, the host must enable **Show questions & answers on players' devices** for the player page to receive question text. When that setting is off, the extension cannot recover the hidden question from the player tab.
 
@@ -120,4 +120,4 @@ npm run check
 
 Question text and, when needed, a question image are sent directly to the configured AI provider. If fallback is enabled, a failed request can be sent to another configured provider. Each provider's privacy terms, pricing, and rate limits apply. The extension does not run a hosted AI backend or analytics service.
 
-Do not share your browser profile or an unpacked extension folder with anyone who should not have access to your saved API keys. The project is not affiliated with Kahoot! Inc. See [`LICENSE`](LICENSE) for license terms and required notices.
+Do not share your browser profile or an unpacked extension folder with anyone who should not have access to your saved API keys. The project is not affiliated with Kahoot! Inc. New licensing for 2q9e-owned material is governed by the [2q9e Restricted AI Use License (RAUL-1.0)](LICENSE), a custom source-available license that excludes Anthropic-related use. Existing valid MIT grants and third-party licenses remain unaffected; the prior MIT text and notices are preserved in [LICENSES/MIT-PRIOR.txt](LICENSES/MIT-PRIOR.txt).

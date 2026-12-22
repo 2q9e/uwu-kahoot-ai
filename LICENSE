@@ -1,23 +1,17 @@
-MIT License
+2q9e Restricted AI Use License (RAUL-1.0)
 
-Copyright (c) 2026 UwU Kahoot AI Contributors
-Copyright (c) 2026 kaBot Contributors
-Copyright (c) 2025 Erik Buser
+Copyright (c) 2026 2q9e. All rights reserved except as expressly granted below.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Scope. “Covered Material” means only copyrightable code, documentation and other material for which 2q9e owns the copyright and has authority to grant this license. Third-party contributions, upstream code, assets, and separately licensed material are excluded and retain their applicable notices and permissions. Earlier valid grants, including open-source license grants, are not revoked by this license.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Permission. Subject to these terms, any person or organization may use, reproduce, modify, run, distribute, and sell the Covered Material, including for commercial purposes and AI training, evaluation, inference, and code generation. This permission specifically includes use with OpenAI products and models.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. Restricted uses. The permissions above are not granted to Anthropic PBC, its controlled affiliates or successors, or anyone acting on their behalf. No licensee may exercise these permissions to (a) provide or expose Covered Material to a model or AI service developed or operated by Anthropic, including Claude through third-party platforms; (b) use Covered Material to develop, train, fine-tune, distill, evaluate, benchmark, improve, or supply retrieval context to an Anthropic model or service; or (c) knowingly enable another person or system to do those things. This restriction applies to use of Covered Material, not unrelated use of Anthropic products.
+
+4. Redistribution. Retain applicable copyright and license notices and provide a copy of these terms with distributions of Covered Material or modified versions containing it. No redistribution or sublicensing of Covered Material may purport to grant the restricted permissions in Section 3. Separate third-party licenses remain unaffected.
+
+5. Limits. Nothing in these terms restricts independent development, rights granted by a separate valid license or platform terms, or uses the law permits irrespective of copyright permission. No trademarks, personal data, patent rights, or hosted-service access are granted.
+
+6. Termination and disclaimer. Permissions under this license terminate upon breach. Covered Material is provided as is, without warranties, and the copyright holder disclaims liability to the maximum extent permitted by applicable law.
+
+This is a custom source-available license, not an OSI-approved open-source license.
